@@ -1,0 +1,212 @@
+[
+  {
+    "num": 1,
+    "file": "01.png",
+    "title": "Dataset source page",
+    "description": "This figure identifies the NPS-2009-HFSJTEST1 educational dataset source. It establishes where the forensic material used in the laboratory exercise came from before it was loaded into Autopsy."
+  },
+  {
+    "num": 2,
+    "file": "02.png",
+    "title": "Autopsy host selection",
+    "description": "This figure shows the Autopsy Add Data Source wizard at the host-selection stage. It documents the initial setup step in which the examiner prepares the case environment for adding the supplied forensic image."
+  },
+  {
+    "num": 3,
+    "file": "03.png",
+    "title": "Selecting the data-source location",
+    "description": "This figure documents browsing to the dataset location and selecting the relevant disk-image file. Correct source selection is important so the examination is performed on the intended evidence image."
+  },
+  {
+    "num": 4,
+    "file": "04.png",
+    "title": "Autopsy case workspace",
+    "description": "This figure presents the Autopsy case workspace. It shows the main examination environment and navigation areas used to manage the case and review its data sources."
+  },
+  {
+    "num": 5,
+    "file": "05.png",
+    "title": "Reviewing the loaded source",
+    "description": "This figure shows the selected data source in the Autopsy workspace. It records that the image has been added to the case and is available for the subsequent examination workflow."
+  },
+  {
+    "num": 6,
+    "file": "06.png",
+    "title": "Configuring ingest modules",
+    "description": "This figure shows the ingest configuration window. The examiner reviews the processing modules available for the selected source before starting analysis."
+  },
+  {
+    "num": 7,
+    "file": "07.png",
+    "title": "Reviewing the case tree",
+    "description": "This figure presents the populated case tree after the data-source workflow. The tree provides access to the loaded image, file-system structures, and processing-result categories."
+  },
+  {
+    "num": 8,
+    "file": "08.png",
+    "title": "Expanding the file-system structure",
+    "description": "This figure shows the examiner expanding the file-system structure in the case tree. This navigation step helps reveal the directories and file-system nodes available for closer inspection."
+  },
+  {
+    "num": 9,
+    "file": "09.png",
+    "title": "Inspecting the data-source contents",
+    "description": "This figure shows entries associated with the selected data source in the main workspace. It documents the transition from case setup to browsing the contents made available by Autopsy."
+  },
+  {
+    "num": 10,
+    "file": "10.png",
+    "title": "Reviewing file-system entries",
+    "description": "This figure presents a file-system listing with metadata columns. The view helps the examiner review available entries and inspect the information Autopsy displays for each item."
+  },
+  {
+    "num": 11,
+    "file": "11.png",
+    "title": "Navigating a selected directory",
+    "description": "This figure documents opening a selected directory or node to inspect its contents. Directory navigation helps organize the examination and locate relevant file-system entries."
+  },
+  {
+    "num": 12,
+    "file": "12.png",
+    "title": "Comparing available entries",
+    "description": "This figure provides another view of the entries available within the supplied source. Comparing listings helps the examiner understand the structure and content presented by the forensic image."
+  },
+  {
+    "num": 13,
+    "file": "13.png",
+    "title": "Selecting an item for review",
+    "description": "This figure shows an individual entry selected for review. The highlighted item can be examined through the properties or details area without treating selection alone as proof of user activity."
+  },
+  {
+    "num": 14,
+    "file": "14.png",
+    "title": "Reviewing directory contents",
+    "description": "This figure shows the contents of a selected directory. It supports the step-by-step review of the available file-system structure and its displayed entries."
+  },
+  {
+    "num": 15,
+    "file": "15.png",
+    "title": "Inspecting a file-system artifact",
+    "description": "This figure records the selection of a file-system artifact for closer inspection. The examiner can use the displayed information to decide whether the item needs further analysis."
+  },
+  {
+    "num": 16,
+    "file": "16.png",
+    "title": "Examining another selected item",
+    "description": "This figure documents the examination of another selected item in the Autopsy workspace. Reviewing multiple entries provides context and supports comparison across the available artifacts."
+  },
+  {
+    "num": 17,
+    "file": "17.png",
+    "title": "Comparing another artifact",
+    "description": "This figure shows a different artifact selected for comparison. The examiner reviews the information displayed for the item while keeping conclusions limited to what the interface actually shows."
+  },
+  {
+    "num": 18,
+    "file": "18.png",
+    "title": "Reviewing file properties",
+    "description": "This figure focuses on the properties displayed for a selected file-system entry. The details area helps the examiner inspect the metadata available for that item."
+  },
+  {
+    "num": 19,
+    "file": "19.png",
+    "title": "Reviewing a group of entries",
+    "description": "This figure documents a further review of a group of file-system entries. It forms part of the systematic browsing process used to understand the contents of the supplied image."
+  },
+  {
+    "num": 20,
+    "file": "20.png",
+    "title": "Continuing file-system examination",
+    "description": "This figure shows the continuation of the file-system examination. The examiner navigates the source structure and selects entries for review as part of the practical workflow."
+  },
+  {
+    "num": 21,
+    "file": "21.png",
+    "title": "Opening the Timeline view",
+    "description": "This figure shows the Autopsy Timeline view being opened. Timeline analysis organizes recorded events chronologically and provides another perspective for examining the available forensic data."
+  },
+  {
+    "num": 22,
+    "file": "22.png",
+    "title": "Viewing the event list",
+    "description": "This figure presents the event list associated with the Timeline view. The listed records can be reviewed to understand which events Autopsy has made available for the selected interval."
+  },
+  {
+    "num": 23,
+    "file": "23.png",
+    "title": "Reviewing timeline events",
+    "description": "This figure shows timeline events with their displayed timestamps. The chronological presentation can help identify periods for closer examination, but individual events should be correlated with other artifacts before interpretation."
+  },
+  {
+    "num": 24,
+    "file": "24.png",
+    "title": "Adjusting the timeline view",
+    "description": "This figure documents adjustment of the Timeline view. Changing the visible range or presentation helps focus the review on a particular portion of the available event data."
+  },
+  {
+    "num": 25,
+    "file": "25.png",
+    "title": "Reviewing a selected time range",
+    "description": "This figure shows a selected time interval being examined more closely. Narrowing the range can make it easier to review the events displayed within that period."
+  },
+  {
+    "num": 26,
+    "file": "26.png",
+    "title": "Comparing timeline details",
+    "description": "This figure presents another timeline view for comparison. Reviewing the displayed event details across views helps the examiner assess the available chronological information."
+  },
+  {
+    "num": 27,
+    "file": "27.png",
+    "title": "Returning to the case file views",
+    "description": "This figure shows a return to the main case and file views after the timeline review. It documents moving between Autopsy examination areas as part of the overall workflow."
+  },
+  {
+    "num": 28,
+    "file": "28.png",
+    "title": "Reviewing available result categories",
+    "description": "This figure shows the available result categories in the file-view navigation. The examiner reviews these categories to identify which types of results are displayed by the current processing run."
+  },
+  {
+    "num": 29,
+    "file": "29.png",
+    "title": "Inspecting file-type results",
+    "description": "This figure presents the file-type results and their displayed counts. These counts describe what Autopsy reported for the processed source and should not be interpreted as proof that other data never existed."
+  },
+  {
+    "num": 30,
+    "file": "30.png",
+    "title": "Reviewing additional file-type information",
+    "description": "This figure documents continued review of file-type or result information. It provides an additional record of the categories and information available in the current case."
+  },
+  {
+    "num": 31,
+    "file": "31.png",
+    "title": "Checking analysis-result categories",
+    "description": "This figure shows the Analysis Results area being inspected. The examiner checks whether Autopsy displays analysis results in this section and records the visible outcome without overstating its meaning."
+  },
+  {
+    "num": 32,
+    "file": "32.png",
+    "title": "Generating the HTML report",
+    "description": "This figure documents the report-generation progress window. It records the stage in which Autopsy creates the HTML report from the case information and selected report options."
+  },
+  {
+    "num": 33,
+    "file": "33.png",
+    "title": "Reviewing the case after report generation",
+    "description": "This figure shows the Autopsy case workspace after report generation. It provides a view of the case and its loaded data sources following the report-creation step."
+  },
+  {
+    "num": 34,
+    "file": "34.png",
+    "title": "Reading the generated report",
+    "description": "This figure shows the generated HTML report opened in a web browser. The report navigation and summary allow the examiner to review the exported case information outside the Autopsy interface."
+  },
+  {
+    "num": 35,
+    "file": "35.png",
+    "title": "Reviewing report details",
+    "description": "This figure presents further details from the generated HTML report, including case and software information. It documents the final report-review stage of the laboratory exercise."
+  }
+]
